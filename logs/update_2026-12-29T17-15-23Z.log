@@ -1,0 +1,87 @@
+2026-12-29T17:15:23Z INFO Logging to /tmp/logs/update_2026-12-29T17-15-23Z.log.
+2026-12-29T17:15:23Z INFO Update valid-nwb-file-to-byte-weighted-hill-numbers (base directory /tmp).
+2026-12-29T17:15:26Z INFO Processing 52 items (252746 already recorded).
+2026-12-29T17:15:27Z WARNING 22098eed-4a09-493e-a6fe-329a30eeb7a5: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:27Z WARNING 1fce6136-8c26-42bc-b539-99a3700e6737: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:27Z WARNING [1/52] 22098eed-4a09-493e-a6fe-329a30eeb7a5: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:27Z WARNING [2/52] 1fce6136-8c26-42bc-b539-99a3700e6737: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:27Z WARNING 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:27Z WARNING [3/52] 29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:27Z WARNING 283be484-5448-4041-9ba4-7dbe78786c68: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:27Z WARNING [4/52] 283be484-5448-4041-9ba4-7dbe78786c68: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:28Z INFO [5/52] 0381c027-ba28-4d21-864e-69decd286be8: D0 41, D1 2.0007, 0.03 GB stored; 1.3 s; peak memory 555 MiB.
+2026-12-29T17:15:28Z WARNING 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:28Z WARNING [6/52] 2b15f4ba-02a3-4b27-8a5b-9f138ab573b4: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:28Z WARNING 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:28Z WARNING [7/52] 2f0c6b0f-dc77-4f99-8291-40182bb7c33d: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:30Z INFO [8/52] 271ab562-9f95-4d12-ad91-ed2e27464d68: D0 149, D1 11.2325, 0.05 GB stored; 3.5 s; peak memory 555 MiB.
+2026-12-29T17:15:30Z WARNING 4e1d297f-0b59-4c5f-9921-b6f2ae43fbb2: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:30Z WARNING [9/52] 4e1d297f-0b59-4c5f-9921-b6f2ae43fbb2: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:30Z INFO [10/52] 190022ac-9024-4fe1-b67f-d46443f12f96: D0 137, D1 8.4767, 0.07 GB stored; 4.1 s; peak memory 555 MiB.
+2026-12-29T17:15:30Z WARNING 50735875-8d6c-4f03-b56b-42edee43966a: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:30Z WARNING [11/52] 50735875-8d6c-4f03-b56b-42edee43966a: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z WARNING 55b0eaf2-97db-4e54-945c-6bea7d076ea8: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [12/52] 55b0eaf2-97db-4e54-945c-6bea7d076ea8: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z WARNING 5634113c-8845-466b-b1c9-37dd0916b27a: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [13/52] 5634113c-8845-466b-b1c9-37dd0916b27a: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z INFO [14/52] 1ac39d5c-715c-477e-9ceb-fbf13b1ace24: D0 171, D1 19.9504, 0.07 GB stored; 4.7 s; peak memory 555 MiB.
+2026-12-29T17:15:31Z WARNING 57e4de6d-eb83-4c12-82b8-69fb1e719360: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [15/52] 57e4de6d-eb83-4c12-82b8-69fb1e719360: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z WARNING 5d4e8cb2-4078-47fa-aca2-f92dc34bf0f4: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [16/52] 5d4e8cb2-4078-47fa-aca2-f92dc34bf0f4: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z WARNING 60dc0d83-557a-45c0-a5a6-0fd8ffdcb98d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [17/52] 60dc0d83-557a-45c0-a5a6-0fd8ffdcb98d: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:31Z WARNING 69cbf770-dc57-4e25-9ec8-23f3158ad140: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:31Z WARNING [18/52] 69cbf770-dc57-4e25-9ec8-23f3158ad140: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:32Z INFO [19/52] 117ba898-dc0e-428f-a675-42917dc83121: D0 191, D1 9.9972, 0.07 GB stored; 5.5 s; peak memory 555 MiB.
+2026-12-29T17:15:32Z WARNING 6f3233b0-6acd-4502-a111-a33014d9b031: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:32Z WARNING [20/52] 6f3233b0-6acd-4502-a111-a33014d9b031: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:32Z INFO [21/52] 6af3a941-d74e-489c-b624-404f3eeeb265: D0 41, D1 2.0006, 0.03 GB stored; 0.9 s; peak memory 555 MiB.
+2026-12-29T17:15:32Z WARNING 7ef5205b-aa9f-48a4-b8ae-0210a454ea13: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:32Z WARNING [22/52] 7ef5205b-aa9f-48a4-b8ae-0210a454ea13: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:32Z INFO [23/52] 7136e8e7-029f-4781-98be-210b89fd20fa: D0 41, D1 2.0015, 0.01 GB stored; 0.8 s; peak memory 555 MiB.
+2026-12-29T17:15:32Z WARNING 7f355389-b24e-4609-a495-d19e0f540d6c: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:32Z WARNING [24/52] 7f355389-b24e-4609-a495-d19e0f540d6c: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:33Z WARNING 83b481a9-366e-436c-82e3-1badf626c420: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:33Z WARNING [25/52] 83b481a9-366e-436c-82e3-1badf626c420: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:33Z WARNING 96db7dbc-4c00-4dae-8c38-310ea38c1ebd: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:33Z WARNING [26/52] 96db7dbc-4c00-4dae-8c38-310ea38c1ebd: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:33Z WARNING 98973b7a-7453-4f4a-b736-b645e760ec6d: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:33Z WARNING [27/52] 98973b7a-7453-4f4a-b736-b645e760ec6d: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:33Z INFO [28/52] 3dc20656-f6cb-4c54-9233-114a0b457d2c: D0 231, D1 42.5579, 0.05 GB stored; 5.6 s; peak memory 555 MiB.
+2026-12-29T17:15:33Z INFO [29/52] 947dfd7b-397c-4df3-a98b-c48def937e9a: D0 41, D1 2.0009, 0.02 GB stored; 1.1 s; peak memory 555 MiB.
+2026-12-29T17:15:34Z INFO [30/52] 98d46217-7f54-45ab-ac58-0cd1102fb9c6: D0 41, D1 2.0011, 0.02 GB stored; 1.0 s; peak memory 555 MiB.
+2026-12-29T17:15:34Z INFO [31/52] 9e2c3f92-f628-4013-b7c8-54e1b20984dd: D0 41, D1 2.0012, 0.01 GB stored; 0.8 s; peak memory 555 MiB.
+2026-12-29T17:15:34Z WARNING a1f93cbf-fb83-4a02-a02b-e7b92d59fea0: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:34Z WARNING [32/52] a1f93cbf-fb83-4a02-a02b-e7b92d59fea0: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:34Z INFO [33/52] 3a5b6ab5-1c65-41ad-8e97-3171f8f94427: D0 277, D1 120.0621, 0.03 GB stored; 6.8 s; peak memory 555 MiB.
+2026-12-29T17:15:34Z WARNING ad753dd1-cd96-47c8-8e92-fe819b7912e7: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:34Z WARNING [34/52] ad753dd1-cd96-47c8-8e92-fe819b7912e7: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:35Z WARNING be48d964-f725-45d9-b0dd-34e4f3d5bfee: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:35Z WARNING [35/52] be48d964-f725-45d9-b0dd-34e4f3d5bfee: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:35Z WARNING be970e81-00f6-447a-b563-7b7476221b29: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:35Z WARNING [36/52] be970e81-00f6-447a-b563-7b7476221b29: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:35Z WARNING bf9913d2-b4e7-462e-b071-07db3e4b1401: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:35Z WARNING [37/52] bf9913d2-b4e7-462e-b071-07db3e4b1401: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:35Z INFO [38/52] cffde10d-d202-4189-8715-c4b099d74058: D0 41, D1 2.0029, 0.01 GB stored; 0.8 s; peak memory 555 MiB.
+2026-12-29T17:15:36Z WARNING d6371e74-f295-4899-a6d3-b1b497898229: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:36Z WARNING [39/52] d6371e74-f295-4899-a6d3-b1b497898229: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:36Z INFO [40/52] d1c93a83-525d-43ee-88aa-7e1f59e34c97: D0 41, D1 2.0005, 0.04 GB stored; 0.9 s; peak memory 555 MiB.
+2026-12-29T17:15:36Z INFO [41/52] d5f8f59d-de59-4333-a76e-be49b679fcf6: D0 41, D1 2.0027, 0.01 GB stored; 0.8 s; peak memory 555 MiB.
+2026-12-29T17:15:37Z INFO [42/52] e1ac657e-d8d2-4657-a885-7b52d87c3ad1: D0 41, D1 2.0030, 0.01 GB stored; 0.9 s; peak memory 555 MiB.
+2026-12-29T17:15:37Z INFO [43/52] 9bacde32-de90-48d6-a865-60c69e67906e: D0 125, D1 15.1843, 0.03 GB stored; 3.3 s; peak memory 555 MiB.
+2026-12-29T17:15:37Z WARNING f3090250-befe-4082-bb12-f573c798a3c2: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:37Z WARNING [44/52] f3090250-befe-4082-bb12-f573c798a3c2: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:37Z WARNING f72466ba-3e85-4fb2-a1b6-1cf51acff5ec: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:37Z WARNING [45/52] f72466ba-3e85-4fb2-a1b6-1cf51acff5ec: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:37Z INFO [46/52] 4527d3fb-e934-4d3f-843c-38d257d0744a: D0 377, D1 116.0360, 0.06 GB stored; 9.4 s; peak memory 555 MiB.
+2026-12-29T17:15:37Z WARNING fb7d2513-4b16-4fb6-a9d0-a51154ed3edd: failed while reading the NWB file (_PermanentHTTPError: Error getting file length: 404 Not Found)
+2026-12-29T17:15:37Z WARNING [47/52] fb7d2513-4b16-4fb6-a9d0-a51154ed3edd: leaving unrecorded for a later run to retry.
+2026-12-29T17:15:39Z INFO [48/52] 9a977d52-b6b4-4fc4-81d9-71fb48595a67: D0 239, D1 59.2544, 0.04 GB stored; 5.7 s; peak memory 555 MiB.
+2026-12-29T17:15:40Z INFO [49/52] 097fd790-deb6-45e4-b38b-52454a0c9be0: D0 529, D1 31.8189, 0.17 GB stored; 13.8 s; peak memory 555 MiB.
+2026-12-29T17:15:45Z INFO [50/52] f12355d3-6a5f-4e77-b397-fb806f56040a: D0 351, D1 95.7484, 0.14 GB stored; 9.6 s; peak memory 555 MiB.
+2026-12-29T17:15:47Z INFO [51/52] 718b92ad-4271-4d9c-8da3-bccf11778b34: D0 601, D1 150.2631, 0.11 GB stored; 14.9 s; peak memory 555 MiB.
+2026-12-29T17:15:50Z INFO [52/52] e0990211-8d50-450a-8118-eec5577fdf21: D0 483, D1 46.2814, 0.13 GB stored; 14.0 s; peak memory 555 MiB.
+2026-12-29T17:15:50Z INFO Wrote 252769 records to /tmp/derivatives/valid_nwb_file_to_byte_weighted_hill_numbers.zarr (23 new, 29 failed) in 0.4 min (peak memory 640 MiB).
+2026-12-29T17:15:50Z INFO Batch summary: considered=52 new=23 failed=29 left=0 stopped=none
+2026-12-29T17:15:50Z INFO Progress: 252,754 of 252,783 candidates recorded (100.0%).
